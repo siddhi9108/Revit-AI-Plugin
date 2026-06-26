@@ -1,0 +1,8 @@
+{
+  "profiles": {
+    "Revit": {
+      "commandName": "Executable",
+      "executablePath": "%ProgramFiles%\\Autodesk\\Revit $(RevitVersion)\\Revit.exe"
+    }
+  }
+}

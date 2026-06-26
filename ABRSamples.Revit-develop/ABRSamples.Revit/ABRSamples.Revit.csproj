@@ -1,0 +1,75 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<PropertyGroup>
+		<ImportRevitLibs>true</ImportRevitLibs>
+		<ImportCadLibs>false</ImportCadLibs>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<Content Include="addin\ABRSamples.Revit.addin.template">
+			<CopyToOutputDirectory>Never</CopyToOutputDirectory>
+		</Content>
+	</ItemGroup>
+	<ItemGroup>
+		<Compile Include="..\SharedAssemblyInfo.cs" Link="Properties\SharedAssemblyInfo.cs" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Folder Include="Core\Commands\" />
+	  <Folder Include="Resources\Icons\" />
+	</ItemGroup>
+	
+	<!-- NuGet Packages -->
+	<ItemGroup>
+		<PackageReference Include="CommunityToolkit.Mvvm" Version="8.2.2" />
+	</ItemGroup>
+	<ItemGroup>
+	  <Compile Update="Properties\Resources.Designer.cs">
+	    <DesignTime>True</DesignTime>
+	    <AutoGen>True</AutoGen>
+	    <DependentUpon>Resources.resx</DependentUpon>
+	  </Compile>
+	</ItemGroup>
+	<ItemGroup>
+	  <EmbeddedResource Update="Properties\Resources.resx">
+	    <Generator>ResXFileCodeGenerator</Generator>
+	    <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+	  </EmbeddedResource>
+	</ItemGroup>
+
+	<!-- Generate addin file from template with token replacement -->
+	<Target Name="GenerateAddinFile" BeforeTargets="Build">
+		<PropertyGroup>
+			<AddinTemplateFile>$(MSBuildProjectDirectory)\addin\ABRSamples.Revit.addin.template</AddinTemplateFile>
+			<AddinOutputFile>$(MSBuildProjectDirectory)\addin\ABRSamples.Revit.addin</AddinOutputFile>
+		</PropertyGroup>
+		<WriteLinesToFile File="$(AddinOutputFile)" Lines="$([System.IO.File]::ReadAllText('$(AddinTemplateFile)').Replace('$AddinFolderName$','$(RevitAddinFolderName)').Replace('$AssemblyVersion$','$(AssemblyVersion)'))" Overwrite="true" />
+	</Target>
+
+	<PropertyGroup>
+		<PostBuildEvent Condition="'$(SKIP_POST_BUILD)' == ''">
+			echo Configuration: $(Configuration)
+
+			SET PLUGINNAME=$(RevitAddinFolderName)
+			SET ROOTFOLDER=%ProgramData%
+			SET PARENTFOLDER=%ROOTFOLDER%\Autodesk\Revit\Addins\$(RevitVersion)
+			SET PLUGINFOLDER=%PARENTFOLDER%\%PLUGINNAME%
+			SET PROJECTDIR=$(MSBuildProjectDirectory)
+
+			echo Cleaning up old files for $(RevitVersion)...
+
+			if exist "%PARENTFOLDER%\ABRSamples.Revit.addin" del /F /Q "%PARENTFOLDER%\ABRSamples.Revit.addin"
+			if exist "%PLUGINFOLDER%" rmdir /S /Q "%PLUGINFOLDER%"
+
+			echo Creating fresh deployment to $(RevitVersion)...
+
+			mkdir "%PLUGINFOLDER%"
+
+			echo "%PROJECTDIR%"
+			copy "%PROJECTDIR%\addin\*.addin" "%PARENTFOLDER%"
+			copy "*.dll" "%PLUGINFOLDER%"
+
+			echo Deployment complete.
+		</PostBuildEvent>
+	</PropertyGroup>
+
+</Project>

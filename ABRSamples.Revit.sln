@@ -1,0 +1,66 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.3.11505.172 d18.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ABRSamples.Revit", "ABRSamples.Revit\ABRSamples.Revit.csproj", "{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution Items", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Directory.Build.props = Directory.Build.props
+		SharedAssemblyInfo.cs = SharedAssemblyInfo.cs
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug2021|Any CPU = Debug2021|Any CPU
+		Debug2022|Any CPU = Debug2022|Any CPU
+		Debug2023|Any CPU = Debug2023|Any CPU
+		Debug2024|Any CPU = Debug2024|Any CPU
+		Debug2025|Any CPU = Debug2025|Any CPU
+		Debug2026|Any CPU = Debug2026|Any CPU
+		Release|Any CPU = Release|Any CPU
+		Release2021|Any CPU = Release2021|Any CPU
+		Release2022|Any CPU = Release2022|Any CPU
+		Release2023|Any CPU = Release2023|Any CPU
+		Release2024|Any CPU = Release2024|Any CPU
+		Release2025|Any CPU = Release2025|Any CPU
+		Release2026|Any CPU = Release2026|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2021|Any CPU.ActiveCfg = Debug2021|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2021|Any CPU.Build.0 = Debug2021|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2022|Any CPU.ActiveCfg = Debug2022|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2022|Any CPU.Build.0 = Debug2022|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2023|Any CPU.ActiveCfg = Debug2023|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2023|Any CPU.Build.0 = Debug2023|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2024|Any CPU.ActiveCfg = Debug2024|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2024|Any CPU.Build.0 = Debug2024|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2025|Any CPU.ActiveCfg = Debug2025|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2025|Any CPU.Build.0 = Debug2025|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2026|Any CPU.ActiveCfg = Debug2026|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Debug2026|Any CPU.Build.0 = Debug2026|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2021|Any CPU.ActiveCfg = Release2021|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2021|Any CPU.Build.0 = Release2021|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2022|Any CPU.ActiveCfg = Release2022|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2022|Any CPU.Build.0 = Release2022|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2023|Any CPU.ActiveCfg = Release2023|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2023|Any CPU.Build.0 = Release2023|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2024|Any CPU.ActiveCfg = Release2024|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2024|Any CPU.Build.0 = Release2024|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2025|Any CPU.ActiveCfg = Release2025|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2025|Any CPU.Build.0 = Release2025|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2026|Any CPU.ActiveCfg = Release2026|Any CPU
+		{9CCD8977-CCAE-4D14-B38A-ABA58087ADBE}.Release2026|Any CPU.Build.0 = Release2026|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E3FA0C91-44B3-4F1C-9DEE-0017661FFE3D}
+	EndGlobalSection
+EndGlobal

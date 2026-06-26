@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>ABRSamples</Name>
+		<Assembly>$AddinFolderName$\ABRSamples.Revit.dll</Assembly>
+		<FullClassName>ABRSamples.Revit.App</FullClassName>
+		<ClientId>F105049C-24ED-4C2B-9749-514D10F59504</ClientId>
+		<VendorId>www.autobimroute.com</VendorId>
+		<VendorDescription>Auto BIM Route, https://autobimroute.com/</VendorDescription>
+	</AddIn>
+</RevitAddIns>
